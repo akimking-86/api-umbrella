@@ -46,7 +46,7 @@
     "@pnotify/mobile": "^5.2.0",
     "autoprefixer": "^10.4.21",
     "bootbox": "^6.0.4",
-    "bootstrap": "^4.6.2",
+    "bootstrap": "^5.0.0",
     "broccoli-asset-rev": "^3.0.0",
     "codemirror": "^5.65.19",
     "concurrently": "^8.2.2",
